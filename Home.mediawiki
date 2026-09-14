@@ -74,63 +74,6 @@ The copyright and the foregoing restriction extend to reproduction in all media.
 
 All rights reserved.
 
-<span id="contents"></span>
-= ''<br />
-''Contents =
-
-Intellectual Property Rights [[#intellectual-property-rights|4]]
-
-Foreword [[#foreword|4]]
-
-Modal verbs terminology [[#modal-verbs-terminology|4]]
-
-Executive summary [[#executive-summary|4]]
-
-Introduction [[#introduction|4]]
-
-1 Scope [[#scope|5]]
-
-2 References [[#references|5]]
-
-2.1 Normative references [[#normative-references|5]]
-
-2.2 Informative references [[#informative-references|5]]
-
-3 Definition of terms, symbols and abbreviations [[#definition-of-terms-symbols-and-abbreviations|6]]
-
-3.1 Terms [[#terms|6]]
-
-3.2 Symbols [[#symbols|7]]
-
-3.3 Abbreviations [[#abbreviations|7]]
-
-4 Global AI security ecosystem [[#global-ai-security-ecosystem|7]]
-
-4.1 Organization of the ecosystem forums and activities [[#organization-of-the-ecosystem-forums-and-activities|7]]
-
-4.2 Fora that develop techniques, technical standards and operational practices [[#fora-that-develop-techniques-technical-standards-and-operational-practices|8]]
-
-4.3 Major IT developer forums affecting AI security [[#major-it-developer-forums-affecting-ai-security|13]]
-
-4.4 Activities for continuous information exchange [[#activities-for-continuous-information-exchange|15]]
-
-4.5 Centres of excellence [[#centres-of-excellence|15]]
-
-4.6 Reference libraries, continuing conferences, and publications [[#reference-libraries-continuing-conferences-and-publications|16]]
-
-4.7 Heritage sites and historical collections [[#heritage-sites-and-historical-collections|16]]
-
-4.8 Additional exchange sources and methods [[#additional-exchange-sources-and-methods|16]]
-
-Annex A: National AI security ecosystems [[#annex-a-national-ai-security-ecosystems|17]]
-
-Annex B: AI security relationship diagrams [[#annex-b-ai-security-relationship-diagrams|18]]
-
-Annex C: Societal constraints on AI [[#annex-c-societal-constraints-on-ai|19]]
-
-Annex: Bibliography [[#annex-bibliography|20]]
-
-History [[#history|21]]
 
 <span id="intellectual-property-rights"></span>
 = Intellectual Property Rights =
